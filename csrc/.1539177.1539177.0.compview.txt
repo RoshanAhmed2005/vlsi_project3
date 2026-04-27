@@ -1,0 +1,7 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1777261340.790990607, "rt":0.17, "ut":0.05, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777261340.504496970}
+{"VCS_COMP_START_TIME": 1777261340.504496970}
+{"VCS_COMP_END_TIME": 1777261341.053093231}
+{"VCS_USER_OPTIONS": "testbench.v scan_cut.v project.v"}
+{"vcs1": {"peak_mem": 1539729}}

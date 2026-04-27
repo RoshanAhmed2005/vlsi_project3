@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1777227401.616108939, "rt":0.31, "ut":0.10, "st":0.08}}
+{"vcselab":{"timestamp_begin":1777227402.006824032, "rt":0.23, "ut":0.14, "st":0.03}}
+{"link":{"timestamp_begin":1777227402.299132647, "rt":0.24, "ut":0.11, "st":0.08}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777227401.340874910}
+{"VCS_COMP_START_TIME": 1777227401.340874910}
+{"VCS_COMP_END_TIME": 1777227402.622537482}
+{"VCS_USER_OPTIONS": "compress.v scanchains.v testbench.v"}
+{"vcs1": {"peak_mem": 775170}}
+{"stitch_vcselab": {"peak_mem": 775362}}
